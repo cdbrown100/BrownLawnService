@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brown Lawn Service</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f9f0;
+    }
+    header {
+      background-color: #2e8b57;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+      text-align: center;
+    }
+    .cta {
+      background-color: #dff0d8;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .contact-btn {
+      background-color: #4caf50;
+      color: white;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .contact-btn:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Brown Lawn Service</h1>
+    <p>Reliable. Affordable. Local.</p>
+  </header>
+  <section>
+    <h2>About Us</h2>
+    <p>Brown Lawn Service is a youth-run business offering quality lawn mowing and yard care in your neighborhood. We take pride in our work and ensure your yard looks its best.</p>
+    <p>Highlands Ranch, Colorado</p>
+
+    <div class="cta">
+      <h3>Need your lawn mowed?</h3>
+      <p>Contact us today to get a quote and schedule your service!</p>
+      <button class="contact-btn" onclick="contactUs()">Get in Touch</button>
+    </div>
+  </section>
+  <script>
+    function contactUs() {
+      alert("Thanks for your interest! Please call or text us at (303) 807-1202 to schedule a service.");
+    }
+  </script>
+</body>
+</html>
